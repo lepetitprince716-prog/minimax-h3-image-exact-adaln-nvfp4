@@ -46,7 +46,7 @@ scan() {
     if [ -n "$out" ]; then
       printf '%s\n' "$out" | sed 's/^/  /' >&2
     fi
-    echo "secret_scan: values are redacted. For a false positive see 'Second scan: Betterleaks' in PRIVACY.md." >&2
+    echo "secret_scan: values are redacted." >&2
     return 1
   fi
 }
